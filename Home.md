@@ -19,4 +19,5 @@ Need an experienced **elevator service provider** for your property? Contact Kar
 * Phone: +971 55 946 0194
 **Explore professional elevator solutions in Sharjah:**
 https://karsarelevators.com/
+
 Karsar Elevators supporting elevator and escalator requirements across the UAE.Welcome to the Elevator-Company-in-Sharjah wiki!
